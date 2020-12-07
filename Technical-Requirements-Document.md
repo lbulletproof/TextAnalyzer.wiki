@@ -1,4 +1,4 @@
-Technical Requirements Document
+### Technical Requirements Document
 
 FX Text Analyzer
 
@@ -9,34 +9,44 @@ Student Mike Hodges(programmer)
 December 8, 2020
 
 ***
-Project Name:
+# Project Name:
 
 Final Project | Word Occurrences
-Key Stake Holder:
+
+# Key Stake Holder:
+
 Professor Dhrgam Al Kafaf (client)
+
 Student Mike Hodges(programmer)
+
 Timeline:
-	Two Months 
+
+Two Months 
+
 GitHub:
+
 https://github.com/lbulletproof/FX_Text_Analyzer
+
 Java Docs:
+
 https://lbulletproof.github.io/TextAnalyzer/
-Wiki:
 
 Project Description:
 A "word occurrences" application with a GUI that has some basic interactivity with the user. The project has used GUI guidelines and practices so that the GUI is clean and usable. A database has been made to sort and temporarily store the words to then use SQL to create a word and word count list to be displayed.  The word frequencies of all words in the file are sorted by the most frequently used word. The output is in a set of pairs, each pair containing a word and how many times it occurred in the file. The "word occurrences" application has unit testing on the word occurrences class.  Testing has been performed. The developer has gone beyond the client's expectations in several areas. The user can count the word occurrence of any web document. The user can select any portion of the chosen document to count. The Application is well documented, including a Wiki page as well as the required java docs and git hub repository.  And lastly, the word occurrences are displayed in a chart.
+
 SDLC Model Used:
+
 Big Bang Model
  
 Features:
-	Console application to be run in eclipse.
-	The Application allows users to select any URL to count word occurrence.
-	The Application allows users to select the section of the webpage to count.
-	The Application supports JDBC. 
-	The word frequencies are then able to be displayed in a chart.
-	Junit Test.  
-	Published Java Docs
-	Wiki Page.
+	Console application to be run in eclipse.
+	The Application allows users to select any URL to count word occurrence.
+	The Application allows users to select the section of the webpage to count.
+	The Application supports JDBC. 
+	The word frequencies are then able to be displayed in a chart.
+	Junit Test.  
+	Published Java Docs
+	Wiki Page.
 
 Technology used: 
 	Eclipse IDE
