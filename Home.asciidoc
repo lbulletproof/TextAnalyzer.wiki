@@ -1,0 +1,15 @@
+**Technical Requirements Document**
+
+FX Text Analyzer
+
+Professor Dhrgam Al Kafaf (client)
+
+Student Mike Hodges(programmer)
+
+December 8, 2020
+
+
+
+
+***
+
