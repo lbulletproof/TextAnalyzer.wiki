@@ -24,7 +24,7 @@ Two Months
 ## GitHub:
 https://github.com/lbulletproof/FX_Text_Analyzer
 ## Java Docs:
-https://lbulletproof.github.io/TextAnalyzer/
+https://lbulletproof.github.io/FX_Text_Analyzer/
 
 ## Project Description:
 A "word occurrences" application with a GUI that has some basic interactivity with the user. The project has used GUI guidelines and practices so that the GUI is clean and usable. A database has been created to store the words to use in an SQL query temporarily. The query results are used to create a word and word count list. The word frequencies of all words in the file are sorted by the most frequently used words. The output is sets of pairs, each pair containing a word and how many times it occurred in the file. A graph is used to display the results. Testing has been performed on the "word occurrences" applications in the form of Unit testing on the word occurrences class.  
@@ -86,7 +86,7 @@ DELETE FROM word ;
 SET SQL_SAFE_UPDATES = 1;
 END
 
-CREATE DEFINER=`root`@`localhost` PROCEDURE `insert word`(IN word varchar(40))
+CREATE DEFINER=`root`@`localhost` PROCEDURE `insert the word`(IN word varchar(40))
 BEGIN
 INSERT INTO word (`word`) VALUES (word);
 END
