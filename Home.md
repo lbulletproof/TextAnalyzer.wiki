@@ -25,8 +25,7 @@ Two Months
 https://github.com/lbulletproof/FX_Text_Analyzer
 ## Java Docs:
 https://lbulletproof.github.io/TextAnalyzer/
-## Wiki:
-https://github.com/lbulletproof/TextAnalyzer/wiki
+
 ## Project Description:
 A "word occurrences" application with a GUI that has some basic interactivity with the user. The project has used GUI guidelines and practices so that the GUI is clean and usable. A database has been created to store the words to use in an SQL query temporarily. The query results are used to create a word and word count list. The word frequencies of all words in the file are sorted by the most frequently used words. The output is sets of pairs, each pair containing a word and how many times it occurred in the file. A graph is used to display the results. Testing has been performed on the "word occurrences" applications in the form of Unit testing on the word occurrences class.  
 The developer has gone beyond the client's expectations in several areas. The user can count the word occurrence of any web document. The user can select any portion of the chosen document to count. The Application is well documented, including a Wiki page and the required java docs and git hub repository.  And lastly, the word occurrences are displayed in a chart.
